@@ -46,6 +46,10 @@ history table. 7 pages.
 
 The pictures under `wp-content/uploads/` are WebP files named after the original, for example `team3.jpeg.webp`, and every page points at them. This cut the uploaded images from 14.7 MB to 8.7 MB and the pictures on the home page from about 878 KiB to about 390 KiB. Seven images stayed as they were because WebP was not clearly smaller. Files inside `wp-content/plugins/` and the theme are third-party and were left as they were. A re-export from WordPress brings the original PNG and JPEG files back, so convert them again after exporting.
 
+## The `before/` folder
+
+A frozen copy of the site as it was on 4 December 2026, before the speed, mobile and search fixes, with its links pointing inside the copy. It is the "before" in a before-and-after comparison and is not edited. Personal details were removed from the site before the copy was made.
+
 ## Change history
 
 | Date | Description | Programmer name |
@@ -54,3 +58,4 @@ The pictures under `wp-content/uploads/` are WebP files named after the original
 | 11/10/2026 | Added file headers and docs | EPPE |
 | 11/10/2026 | Converted images to WebP | EPPE |
 | 12/04/2026 | Removed phone and address | EPPE |
+| 12/04/2026 | Added frozen before copy | EPPE |
