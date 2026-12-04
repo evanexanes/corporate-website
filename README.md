@@ -25,9 +25,9 @@ Lighthouse results for the live demo with mobile settings:
 
 | Performance | Accessibility | Best practices | Largest contentful paint |
 |---|---|---|---|
-| 71 | 93 | 100 | 5.7 s |
+| 81 | 94 | 100 | 3.1 s |
 
-Lighthouse 12.8.2, mobile settings with simulated throttling, median of three runs from a laptop on 10 November 2026. The performance score varied from 70 to 77 between runs. The home page transfers about 1.0 MB, down from about 1.5 MB before the uploaded images were converted to WebP. The SEO score is left out because these demo pages carry a `noindex` tag.
+Lighthouse 13.6.0, mobile settings with simulated throttling, median of three runs from a laptop on 4 December 2026. The home page transfers about 0.7 MB. The frozen copy from before the speed fix, [`before/`](https://evanexanes.github.io/corporate-website/before/), scored 71 with a 5.3 s largest contentful paint on the same day. The SEO score is left out because these demo pages carry a `noindex` tag.
 
 ## Contents
 - [What this shows](#what-this-shows)
