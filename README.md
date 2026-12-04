@@ -25,9 +25,9 @@ Lighthouse results for the live demo with mobile settings:
 
 | Performance | Accessibility | Best practices | Largest contentful paint |
 |---|---|---|---|
-| 81 | 94 | 100 | 3.1 s |
+| 86 | 93 | 100 | 2.7 s |
 
-Lighthouse 13.6.0, mobile settings with simulated throttling, median of three runs from a laptop on 4 December 2026. The home page transfers about 0.7 MB. The frozen copy from before the speed fix, [`before/`](https://evanexanes.github.io/corporate-website/before/), scored 71 with a 5.3 s largest contentful paint on the same day. The SEO score is left out because these demo pages carry a `noindex` tag.
+Lighthouse 13.6.0, mobile settings with simulated throttling, median of three runs from a laptop on 4 December 2026. The home page transfers about 0.5 MB. The frozen copy from before the speed fix, [`before/`](https://evanexanes.github.io/corporate-website/before/), scored 71 with a 5.3 s largest contentful paint on the same day. The speed fix alone brought that to 81 and 3.1 s. The figures in the table were measured after a later content clean-up removed several sections, so the speed fix is not the only reason for the change. The SEO score is left out because these demo pages carry a `noindex` tag.
 
 ## Contents
 - [What this shows](#what-this-shows)

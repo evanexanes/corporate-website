@@ -59,3 +59,4 @@ A frozen copy of the site as it was on 4 December 2026, before the speed, mobile
 | 12/04/2026 | Speed, mobile and search fixes | EPPE |
 | 12/04/2026 | Updated Lighthouse numbers | EPPE |
 | 12/04/2026 | Practice site content clean-up | EPPE |
+| 12/04/2026 | Updated Lighthouse numbers | EPPE |
