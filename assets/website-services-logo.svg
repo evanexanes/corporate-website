@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Program name : website-services-logo.svg
+Description  : Wordmark logo for Website Services.
+Author       : Exanes, Evan Prens
+Date Compiled: 2026-12-04
+
+History
+Date          Description                       Programmer name
+2026-12-04    Initial Implementation            EPPE
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 613 168" width="613" height="168" role="img" aria-label="Website Services">
+  <text x="306.5" y="84" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="Merriweather, Georgia, serif" font-size="72" textLength="600">Website Services</text>
+</svg>

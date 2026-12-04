@@ -28,10 +28,7 @@ history table. 7 pages.
 | File | Page title |
 |---|---|
 | `about/index.html` | About |
-| `author/corporate/index.html` | corporate |
-| `category/uncategorized/index.html` | Uncategorized |
 | `contact/index.html` | Contact |
-| `hello-world/index.html` | Hello world! |
 | `index.html` | Corporate Website |
 | `services/index.html` | Services |
 
@@ -61,3 +58,4 @@ A frozen copy of the site as it was on 4 December 2026, before the speed, mobile
 | 12/04/2026 | Added frozen before copy | EPPE |
 | 12/04/2026 | Speed, mobile and search fixes | EPPE |
 | 12/04/2026 | Updated Lighthouse numbers | EPPE |
+| 12/04/2026 | Practice site content clean-up | EPPE |

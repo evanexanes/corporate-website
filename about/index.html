@@ -14,6 +14,7 @@ Date           Description                      Programmer name
 11/10/2026     Converted images to WebP         EPPE
 12/04/2026     Removed phone and address        EPPE
 12/04/2026     Speed, mobile and search fixes   EPPE
+12/04/2026     Practice site content clean-up   EPPE
 ======================================================================
 -->
 <html class="html" lang="en-US">
@@ -71,6 +72,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <style type="text/css">
 /* Colors */body .theme-button,body input[type="submit"],body button[type="submit"],body button,body .button,body div.wpforms-container-full .wpforms-form input[type=submit],body div.wpforms-container-full .wpforms-form button[type=submit],body div.wpforms-container-full .wpforms-form .wpforms-page-button,.woocommerce-cart .wp-element-button,.woocommerce-checkout .wp-element-button,.wp-block-button__link{border-color:#ffffff}body .theme-button:hover,body input[type="submit"]:hover,body button[type="submit"]:hover,body button:hover,body .button:hover,body div.wpforms-container-full .wpforms-form input[type=submit]:hover,body div.wpforms-container-full .wpforms-form input[type=submit]:active,body div.wpforms-container-full .wpforms-form button[type=submit]:hover,body div.wpforms-container-full .wpforms-form button[type=submit]:active,body div.wpforms-container-full .wpforms-form .wpforms-page-button:hover,body div.wpforms-container-full .wpforms-form .wpforms-page-button:active,.woocommerce-cart .wp-element-button:hover,.woocommerce-checkout .wp-element-button:hover,.wp-block-button__link:hover{border-color:#ffffff}/* OceanWP Style Settings CSS */.theme-button,input[type="submit"],button[type="submit"],button,.button,body div.wpforms-container-full .wpforms-form input[type=submit],body div.wpforms-container-full .wpforms-form button[type=submit],body div.wpforms-container-full .wpforms-form .wpforms-page-button{border-style:solid}.theme-button,input[type="submit"],button[type="submit"],button,.button,body div.wpforms-container-full .wpforms-form input[type=submit],body div.wpforms-container-full .wpforms-form button[type=submit],body div.wpforms-container-full .wpforms-form .wpforms-page-button{border-width:1px}form input[type="text"],form input[type="password"],form input[type="email"],form input[type="url"],form input[type="date"],form input[type="month"],form input[type="time"],form input[type="datetime"],form input[type="datetime-local"],form input[type="week"],form input[type="number"],form input[type="search"],form input[type="tel"],form input[type="color"],form select,form textarea,.woocommerce .woocommerce-checkout .select2-container--default .select2-selection--single{border-style:solid}body div.wpforms-container-full .wpforms-form input[type=date],body div.wpforms-container-full .wpforms-form input[type=datetime],body div.wpforms-container-full .wpforms-form input[type=datetime-local],body div.wpforms-container-full .wpforms-form input[type=email],body div.wpforms-container-full .wpforms-form input[type=month],body div.wpforms-container-full .wpforms-form input[type=number],body div.wpforms-container-full .wpforms-form input[type=password],body div.wpforms-container-full .wpforms-form input[type=range],body div.wpforms-container-full .wpforms-form input[type=search],body div.wpforms-container-full .wpforms-form input[type=tel],body div.wpforms-container-full .wpforms-form input[type=text],body div.wpforms-container-full .wpforms-form input[type=time],body div.wpforms-container-full .wpforms-form input[type=url],body div.wpforms-container-full .wpforms-form input[type=week],body div.wpforms-container-full .wpforms-form select,body div.wpforms-container-full .wpforms-form textarea{border-style:solid}form input[type="text"],form input[type="password"],form input[type="email"],form input[type="url"],form input[type="date"],form input[type="month"],form input[type="time"],form input[type="datetime"],form input[type="datetime-local"],form input[type="week"],form input[type="number"],form input[type="search"],form input[type="tel"],form input[type="color"],form select,form textarea{border-radius:3px}body div.wpforms-container-full .wpforms-form input[type=date],body div.wpforms-container-full .wpforms-form input[type=datetime],body div.wpforms-container-full .wpforms-form input[type=datetime-local],body div.wpforms-container-full .wpforms-form input[type=email],body div.wpforms-container-full .wpforms-form input[type=month],body div.wpforms-container-full .wpforms-form input[type=number],body div.wpforms-container-full .wpforms-form input[type=password],body div.wpforms-container-full .wpforms-form input[type=range],body div.wpforms-container-full .wpforms-form input[type=search],body div.wpforms-container-full .wpforms-form input[type=tel],body div.wpforms-container-full .wpforms-form input[type=text],body div.wpforms-container-full .wpforms-form input[type=time],body div.wpforms-container-full .wpforms-form input[type=url],body div.wpforms-container-full .wpforms-form input[type=week],body div.wpforms-container-full .wpforms-form select,body div.wpforms-container-full .wpforms-form textarea{border-radius:3px}/* Header */#site-header,.has-transparent-header .is-sticky #site-header,.has-vh-transparent .is-sticky #site-header.vertical-header,#searchform-header-replace{background-color:#26253f}#site-header.has-header-media .overlay-header-media{background-color:rgba(0,0,0,0.5)}#site-logo #site-logo-inner a img,#site-header.center-header #site-navigation-wrap .middle-site-logo a img{max-width:170px}#site-navigation-wrap .dropdown-menu >li >a,.oceanwp-mobile-menu-icon a,#searchform-header-replace-close{color:#ffffff}#site-navigation-wrap .dropdown-menu >li >a .owp-icon use,.oceanwp-mobile-menu-icon a .owp-icon use,#searchform-header-replace-close .owp-icon use{stroke:#ffffff}#site-navigation-wrap .dropdown-menu >li >a:hover,.oceanwp-mobile-menu-icon a:hover,#searchform-header-replace-close:hover{color:#ffffff}#site-navigation-wrap .dropdown-menu >li >a:hover .owp-icon use,.oceanwp-mobile-menu-icon a:hover .owp-icon use,#searchform-header-replace-close:hover .owp-icon use{stroke:#ffffff}#site-navigation-wrap .dropdown-menu >li >a:hover,#site-navigation-wrap .dropdown-menu >li.sfHover >a{background-color:#000000}#site-navigation-wrap .dropdown-menu >.current-menu-item >a,#site-navigation-wrap .dropdown-menu >.current-menu-ancestor >a,#site-navigation-wrap .dropdown-menu >.current-menu-item >a:hover,#site-navigation-wrap .dropdown-menu >.current-menu-ancestor >a:hover{background-color:#070707}@media (max-width:767px){#top-bar-nav,#site-navigation-wrap,.oceanwp-social-menu,.after-header-content{display:none}.center-logo #site-logo{float:none;position:absolute;left:50%;padding:0;-webkit-transform:translateX(-50%);transform:translateX(-50%)}#site-header.center-header #site-logo,.oceanwp-mobile-menu-icon,#oceanwp-cart-sidebar-wrap{display:block}body.vertical-header-style #outer-wrap{margin:0 !important}#site-header.vertical-header{position:relative;width:100%;left:0 !important;right:0 !important}#site-header.vertical-header .has-template >#site-logo{display:block}#site-header.vertical-header #site-header-inner{display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;-webkit-align-items:center;align-items:center;padding:0;max-width:90%}#site-header.vertical-header #site-header-inner >*:not(.oceanwp-mobile-menu-icon){display:none}#site-header.vertical-header #site-header-inner >*{padding:0 !important}#site-header.vertical-header #site-header-inner #site-logo{display:block;margin:0;width:50%;text-align:left}body.rtl #site-header.vertical-header #site-header-inner #site-logo{text-align:right}#site-header.vertical-header #site-header-inner .oceanwp-mobile-menu-icon{width:50%;text-align:right}body.rtl #site-header.vertical-header #site-header-inner .oceanwp-mobile-menu-icon{text-align:left}#site-header.vertical-header .vertical-toggle,body.vertical-header-style.vh-closed #site-header.vertical-header .vertical-toggle{display:none}#site-logo.has-responsive-logo .custom-logo-link{display:none}#site-logo.has-responsive-logo .responsive-logo-link{display:block}.is-sticky #site-logo.has-sticky-logo .responsive-logo-link{display:none}.is-sticky #site-logo.has-responsive-logo .sticky-logo-link{display:block}#top-bar.has-no-content #top-bar-social.top-bar-left,#top-bar.has-no-content #top-bar-social.top-bar-right{position:inherit;left:auto;right:auto;float:none;height:auto;line-height:1.5em;margin-top:0;text-align:center}#top-bar.has-no-content #top-bar-social li{float:none;display:inline-block}.owp-cart-overlay,#side-panel-wrap a.side-panel-btn{display:none !important}}.sidr-class-dropdown-menu ul,#mobile-dropdown ul li ul,#mobile-fullscreen ul ul.sub-menu{background-color:#1c1a2f}body .sidr-class-mobile-searchform input,#mobile-dropdown #mobile-menu-search form input{background-color:#00000005}body .sidr-class-mobile-searchform input,body .sidr-class-mobile-searchform input:focus,#mobile-dropdown #mobile-menu-search form input,#mobile-fullscreen #mobile-search input,#mobile-fullscreen #mobile-search .search-text{color:#ffffff}/* Topbar */#top-bar-wrap,.oceanwp-top-bar-sticky{background-color:#1d1c3f}#top-bar-wrap{border-color:#f2f2f200}#top-bar-wrap,#top-bar-content strong{color:#ffffff}#top-bar-content a,#top-bar-social-alt a{color:#ffffff}#top-bar-content a:hover,#top-bar-social-alt a:hover{color:#ffffff}/* Blog CSS */.ocean-single-post-header ul.meta-item li a:hover{color:#333333}/* Footer Copyright */#footer-bottom{background-color:#1d1c3f}/* Typography */body{font-size:14px;line-height:1.8}h1,h2,h3,h4,h5,h6,.theme-heading,.widget-title,.oceanwp-widget-recent-posts-title,.comment-reply-title,.entry-title,.sidebar-box .widget-title{line-height:1.4}h1{font-size:23px;line-height:1.4}h2{font-size:20px;line-height:1.4}h3{font-size:18px;line-height:1.4}h4{font-size:17px;line-height:1.4}h5{font-size:14px;line-height:1.4}h6{font-size:15px;line-height:1.4}.page-header .page-header-title,.page-header.background-image-page-header .page-header-title{font-size:32px;line-height:1.4}.page-header .page-subheading{font-size:15px;line-height:1.8}.site-breadcrumbs,.site-breadcrumbs a{font-size:13px;line-height:1.4}#top-bar-content,#top-bar-social-alt{font-size:12px;line-height:1.8}#site-logo a.site-logo-text{font-size:24px;line-height:1.8}.dropdown-menu ul li a.menu-link,#site-header.full_screen-header .fs-dropdown-menu ul.sub-menu li a{font-size:12px;line-height:1.2;letter-spacing:.6px}.sidr-class-dropdown-menu li a,a.sidr-class-toggle-sidr-close,#mobile-dropdown ul li a,body #mobile-fullscreen ul li a{font-size:15px;line-height:1.8}.blog-entry.post .blog-entry-header .entry-title a{font-size:24px;line-height:1.4}.ocean-single-post-header .single-post-title{font-size:34px;line-height:1.4;letter-spacing:.6px}.ocean-single-post-header ul.meta-item li,.ocean-single-post-header ul.meta-item li a{font-size:13px;line-height:1.4;letter-spacing:.6px}.ocean-single-post-header .post-author-name,.ocean-single-post-header .post-author-name a{font-size:14px;line-height:1.4;letter-spacing:.6px}.ocean-single-post-header .post-author-description{font-size:12px;line-height:1.4;letter-spacing:.6px}.single-post .entry-title{line-height:1.4;letter-spacing:.6px}.single-post ul.meta li,.single-post ul.meta li a{font-size:14px;line-height:1.4;letter-spacing:.6px}.sidebar-box .widget-title,.sidebar-box.widget_block .wp-block-heading{font-size:13px;line-height:1;letter-spacing:1px}#footer-widgets .footer-box .widget-title{font-size:13px;line-height:1;letter-spacing:1px}#footer-bottom #copyright{font-size:12px;line-height:1}#footer-bottom #footer-bottom-menu{font-size:12px;line-height:1}.woocommerce-store-notice.demo_store{line-height:2;letter-spacing:1.5px}.demo_store .woocommerce-store-notice__dismiss-link{line-height:2;letter-spacing:1.5px}.woocommerce ul.products li.product li.title h2,.woocommerce ul.products li.product li.title a{font-size:14px;line-height:1.5}.woocommerce ul.products li.product li.category,.woocommerce ul.products li.product li.category a{font-size:12px;line-height:1}.woocommerce ul.products li.product .price{font-size:18px;line-height:1}.woocommerce ul.products li.product .button,.woocommerce ul.products li.product .product-inner .added_to_cart{font-size:12px;line-height:1.5;letter-spacing:1px}.woocommerce ul.products li.owp-woo-cond-notice span,.woocommerce ul.products li.owp-woo-cond-notice a{font-size:16px;line-height:1;letter-spacing:1px;font-weight:600;text-transform:capitalize}.woocommerce div.product .product_title{font-size:24px;line-height:1.4;letter-spacing:.6px}.woocommerce div.product p.price{font-size:36px;line-height:1}.woocommerce .owp-btn-normal .summary form button.button,.woocommerce .owp-btn-big .summary form button.button,.woocommerce .owp-btn-very-big .summary form button.button{font-size:12px;line-height:1.5;letter-spacing:1px;text-transform:uppercase}.woocommerce div.owp-woo-single-cond-notice span,.woocommerce div.owp-woo-single-cond-notice a{font-size:18px;line-height:2;letter-spacing:1.5px;font-weight:600;text-transform:capitalize}.ocean-preloader--active .preloader-after-content{font-size:20px;line-height:1.8;letter-spacing:.6px}
 </style><style id="fix-ui">.fix-icon svg{width:1em;height:1em;vertical-align:-.125em;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.oceanwp-mobile-menu-icon a.mobile-menu{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;font-size:20px}a.fix-mail{color:inherit;text-decoration:underline}</style>
+<style id="clean-ui">.practice-note{width:100%;box-sizing:border-box;background:#f2e3b3;color:#1b1b2f;font-size:14px;line-height:1.4;padding:8px 12px;text-align:center}.elementor-9 .elementor-element.elementor-element-bb0b107{--width:100%;width:100%}</style>
 </head>
 
 <body class="wp-singular page-template-default page page-id-9 wp-custom-logo wp-embed-responsive wp-theme-oceanwp oceanwp-theme dropdown-mobile no-header-border content-full-screen has-topbar page-header-disabled has-breadcrumbs elementor-default elementor-kit-30 elementor-page elementor-page-9" itemscope="itemscope" itemtype="https://schema.org/WebPage">
@@ -80,6 +82,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 	<div id="outer-wrap" class="site clr">
 
 		<a class="skip-link screen-reader-text" href="#main">Skip to content</a>
+		<div class="practice-note">Practice project: Website Services is a made-up company.</div>
 
 		
 		<div id="wrap" class="clr">
@@ -132,7 +135,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 	
 	<div id="site-logo-inner" class="clr">
 
-		<a href="/corporate-website/" class="custom-logo-link" rel="home"><img fetchpriority="high" width="613" height="168" src="/corporate-website/wp-content/uploads/2025/06/cropped-business-website-logo-1.png" class="custom-logo" alt="Corporate Website" decoding="async" srcset="/corporate-website/wp-content/uploads/2025/06/cropped-business-website-logo-1.png 613w, /corporate-website/wp-content/uploads/2025/06/cropped-business-website-logo-1-300x82.png 300w" sizes="(max-width: 613px) 100vw, 613px"></a>
+		<a href="/corporate-website/" class="custom-logo-link" rel="home"><img fetchpriority="high" width="613" height="168" src="/corporate-website/assets/website-services-logo.svg" class="custom-logo" alt="Website Services" decoding="async"></a>
 	</div><!-- #site-logo-inner -->
 
 	
@@ -221,7 +224,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 					<div class="e-con-inner">
 				<div class="elementor-element elementor-element-dfbae18 elementor-widget elementor-widget-heading" data-id="dfbae18" data-element_type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">Learn About Our History</h2>				</div>
+					<h2 class="elementor-heading-title elementor-size-default">Get To Know Us</h2>				</div>
 				</div>
 				<div class="elementor-element elementor-element-71329f0 elementor-widget elementor-widget-heading" data-id="71329f0" data-element_type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -234,16 +237,15 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 		<div class="elementor-element elementor-element-9a73d63 e-con-full e-flex e-con e-child" data-id="9a73d63" data-element_type="container">
 				<div class="elementor-element elementor-element-3fd5a46 elementor-widget elementor-widget-heading" data-id="3fd5a46" data-element_type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h4 class="elementor-heading-title elementor-size-default">One Step Ahead</h4>				</div>
+					<h4 class="elementor-heading-title elementor-size-default">How We Work</h4>				</div>
 				</div>
 				<div class="elementor-element elementor-element-f55136a elementor-widget elementor-widget-heading" data-id="f55136a" data-element_type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">Why We Are The Best</h2>				</div>
+					<h2 class="elementor-heading-title elementor-size-default">A Simple Way To Work</h2>				</div>
 				</div>
 				</div>
 				<div class="elementor-element elementor-element-e65b845 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="e65b845" data-element_type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p>Lorem ipsum dolor sit amet, conetur adiping elit Lorem ipsum dolor sit amet, cons ectetur adipiscing elit Lorem ipsum dolor sit altmet, conse ctetur adipiscing elit aloma lomiur off silder tolos. Lorem ipsum dolor sitlor amet, conetur adiping elit Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>								</div>
+				<div class="elementor-widget-container"><p>Website Services is a made-up company, created to practise building a business site in WordPress and Elementor. The pages show how a small agency could present what it offers, how a project runs and how to get in touch.</p></div>
 				</div>
 					</div>
 				</div>
@@ -259,8 +261,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 					<h2 class="elementor-heading-title elementor-size-default">Understanding Your Business</h2>				</div>
 				</div>
 				<div class="elementor-element elementor-element-08664c4 elementor-widget elementor-widget-text-editor" data-id="08664c4" data-element_type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									Lorem ipsum dolor sit amet of, cotns ctetur all of the adip scing sed do eiusmod dunt.								</div>
+				<div class="elementor-widget-container"><p>We start by asking what your business does and who you want to reach.</p></div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-b98fe8d e-con-full e-flex e-con e-child" data-id="b98fe8d" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
@@ -273,8 +274,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 					<h2 class="elementor-heading-title elementor-size-default">Building Your Website<br></h2>				</div>
 				</div>
 				<div class="elementor-element elementor-element-f40be95 elementor-widget elementor-widget-text-editor" data-id="f40be95" data-element_type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p>Lorem ipsum dolor sit amet of, cotns ctetur all of the adip scing sed do eiusmod dunt.</p>								</div>
+				<div class="elementor-widget-container"><p>We design the pages, add your content and check them on phones and desktops.</p></div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-3392d16 e-con-full e-flex e-con e-child" data-id="3392d16" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
@@ -287,26 +287,12 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 					<h2 class="elementor-heading-title elementor-size-default">Providing You The Support</h2>				</div>
 				</div>
 				<div class="elementor-element elementor-element-7c84701 elementor-widget elementor-widget-text-editor" data-id="7c84701" data-element_type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p>Lorem ipsum dolor sit amet of, cotns ctetur all of the adip scing sed do eiusmod dunt.</p>								</div>
+				<div class="elementor-widget-container"><p>After launch we help with updates and fixes.</p></div>
 				</div>
 				</div>
 					</div>
 				</div>
-		<div class="elementor-element elementor-element-f111ff6 e-flex e-con-boxed e-con e-parent" data-id="f111ff6" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-					<div class="e-con-inner">
-				<div class="elementor-element elementor-element-c87d065 elementor-widget elementor-widget-heading" data-id="c87d065" data-element_type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">“Websites Promote You 24/7: No Employee Will Do That.”</h2>				</div>
-				</div>
-				<div class="elementor-element elementor-element-1076a27 elementor-widget elementor-widget-heading" data-id="1076a27" data-element_type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">Paul Cookson
-</h2>				</div>
-				</div>
-					</div>
-				</div>
-		<div class="elementor-element elementor-element-f67c161 e-flex e-con-boxed e-con e-parent" data-id="f67c161" data-element_type="container">
+				<div class="elementor-element elementor-element-f67c161 e-flex e-con-boxed e-con e-parent" data-id="f67c161" data-element_type="container">
 					<div class="e-con-inner">
 		<div class="elementor-element elementor-element-bb0b107 e-con-full e-flex e-con e-child" data-id="bb0b107" data-element_type="container">
 				<div class="elementor-element elementor-element-d6214d0 elementor-widget elementor-widget-heading" data-id="d6214d0" data-element_type="widget" data-widget_type="heading.default">
@@ -315,12 +301,10 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				</div>
 				<div class="elementor-element elementor-element-08824d0 elementor-widget elementor-widget-heading" data-id="08824d0" data-element_type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">We Work Hard<br>
-In All Fields</h2>				</div>
+					<h2 class="elementor-heading-title elementor-size-default">What We Can<br>Help With</h2>				</div>
 				</div>
 				<div class="elementor-element elementor-element-aa8a144 elementor-widget elementor-widget-text-editor" data-id="aa8a144" data-element_type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud.								</div>
+				<div class="elementor-widget-container"><p>These are four services a small business site often starts with.</p></div>
 				</div>
 		<div class="elementor-element elementor-element-e1ce285 e-grid e-con-full e-con e-child" data-id="e1ce285" data-element_type="container">
 		<div class="elementor-element elementor-element-bddcf7e e-con-full e-flex e-con e-child" data-id="bddcf7e" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
@@ -329,8 +313,7 @@ In All Fields</h2>				</div>
 					<h2 class="elementor-heading-title elementor-size-default">Web Design</h2>				</div>
 				</div>
 				<div class="elementor-element elementor-element-66d016f elementor-widget elementor-widget-text-editor" data-id="66d016f" data-element_type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p>Lorem ipsum dolor sit amet, cons elit, sed do eiusmod tempor incint ut labore.</p>								</div>
+				<div class="elementor-widget-container"><p>Page layouts that read well on phones and desktops.</p></div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-80dde68 e-con-full e-flex e-con e-child" data-id="80dde68" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
@@ -339,8 +322,7 @@ In All Fields</h2>				</div>
 					<h2 class="elementor-heading-title elementor-size-default">SEO</h2>				</div>
 				</div>
 				<div class="elementor-element elementor-element-860b97a elementor-widget elementor-widget-text-editor" data-id="860b97a" data-element_type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p>Lorem ipsum dolor sit amet, cons elit, sed do eiusmod tempor incint ut labore.</p>								</div>
+				<div class="elementor-widget-container"><p>Clear titles, descriptions and structure for search engines.</p></div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-9da4d19 e-con-full e-flex e-con e-child" data-id="9da4d19" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
@@ -349,8 +331,7 @@ In All Fields</h2>				</div>
 					<h2 class="elementor-heading-title elementor-size-default">Graphic Design</h2>				</div>
 				</div>
 				<div class="elementor-element elementor-element-07d1221 elementor-widget elementor-widget-text-editor" data-id="07d1221" data-element_type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p>Lorem ipsum dolor sit amet, cons elit, sed do eiusmod tempor incint ut labore.</p>								</div>
+				<div class="elementor-widget-container"><p>Graphics that match the look of your site.</p></div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-b0b5264 e-con-full e-flex e-con e-child" data-id="b0b5264" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
@@ -359,46 +340,21 @@ In All Fields</h2>				</div>
 					<h2 class="elementor-heading-title elementor-size-default">Mobile App</h2>				</div>
 				</div>
 				<div class="elementor-element elementor-element-d184fb6 elementor-widget elementor-widget-text-editor" data-id="d184fb6" data-element_type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p>Lorem ipsum dolor sit amet, cons elit, sed do eiusmod tempor incint ut labore.</p>								</div>
+				<div class="elementor-widget-container"><p>App screens planned around what your visitors need.</p></div>
 				</div>
 				</div>
 				</div>
 				</div>
-		<div class="elementor-element elementor-element-c77c9dd e-con-full e-flex e-con e-child" data-id="c77c9dd" data-element_type="container">
-				<div class="elementor-element elementor-element-9d32bf7 elementor-widget elementor-widget-image" data-id="9d32bf7" data-element_type="widget" data-widget_type="image.default">
-				<div class="elementor-widget-container">
-															<img decoding="async" width="768" height="512" src="/corporate-website/wp-content/uploads/2025/06/hero-img-768x512-1.jpeg.webp" class="attachment-medium_large size-medium_large wp-image-125" alt="" srcset="/corporate-website/wp-content/uploads/2025/06/hero-img-768x512-1.jpeg.webp 768w, /corporate-website/wp-content/uploads/2025/06/hero-img-768x512-1-300x200.jpeg.webp 300w" sizes="(max-width: 768px) 100vw, 768px">															</div>
-				</div>
-		<div class="elementor-element elementor-element-6bc7de0 e-con-full e-flex e-con e-child" data-id="6bc7de0" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-				<div class="elementor-element elementor-element-dff2619 elementor-view-default elementor-widget elementor-widget-icon" data-id="dff2619" data-element_type="widget" data-widget_type="icon.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-icon-wrapper">
-			<div class="elementor-icon">
-			<svg aria-hidden="true" class="e-font-icon-svg e-fas-quote-left" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M464 256h-80v-64c0-35.3 28.7-64 64-64h8c13.3 0 24-10.7 24-24V56c0-13.3-10.7-24-24-24h-8c-88.4 0-160 71.6-160 160v240c0 26.5 21.5 48 48 48h128c26.5 0 48-21.5 48-48V304c0-26.5-21.5-48-48-48zm-288 0H96v-64c0-35.3 28.7-64 64-64h8c13.3 0 24-10.7 24-24V56c0-13.3-10.7-24-24-24h-8C71.6 32 0 103.6 0 192v240c0 26.5 21.5 48 48 48h128c26.5 0 48-21.5 48-48V304c0-26.5-21.5-48-48-48z"></path></svg>			</div>
-		</div>
-						</div>
-				</div>
-				<div class="elementor-element elementor-element-c9c7013 elementor-widget elementor-widget-heading" data-id="c9c7013" data-element_type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<p class="elementor-heading-title elementor-size-default">"They always say that time changes things, but you actually have to change them yourself.”</p>				</div>
-				</div>
-				<div class="elementor-element elementor-element-fce1835 elementor-widget elementor-widget-heading" data-id="fce1835" data-element_type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">Andy Warhol</h2>				</div>
-				</div>
-				</div>
-				</div>
-					</div>
+							</div>
 				</div>
 		<div class="elementor-element elementor-element-76dbea0 e-con-full e-flex e-con e-parent" data-id="76dbea0" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
 				<div class="elementor-element elementor-element-a3de640 elementor-widget elementor-widget-heading" data-id="a3de640" data-element_type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">Our Team Of Experts<br> Are Here For You</h2>				</div>
+					<h2 class="elementor-heading-title elementor-size-default">Have A Project In Mind?</h2>				</div>
 				</div>
 				<div class="elementor-element elementor-element-9ec8527 elementor-widget elementor-widget-heading" data-id="9ec8527" data-element_type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">With 25 Years Of Experience</h2>				</div>
+					<h2 class="elementor-heading-title elementor-size-default">Tell us what you need through the contact page.</h2>				</div>
 				</div>
 				<div class="elementor-element elementor-element-fc248ab elementor-widget elementor-widget-spacer" data-id="fc248ab" data-element_type="widget" data-widget_type="spacer.default">
 				<div class="elementor-widget-container">
@@ -425,7 +381,7 @@ In All Fields</h2>				</div>
 					<div class="e-con-inner">
 				<div class="elementor-element elementor-element-b6a1985 elementor-widget elementor-widget-heading" data-id="b6a1985" data-element_type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">Add Your Heading Text Here</h2>				</div>
+					<h2 class="elementor-heading-title elementor-size-default">Good To Know</h2>				</div>
 				</div>
 				<div class="elementor-element elementor-element-4e85c72 elementor-widget elementor-widget-heading" data-id="4e85c72" data-element_type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -437,7 +393,7 @@ In All Fields</h2>				</div>
 							<div class="e-n-accordion" aria-label="Accordion. Open links with Enter or Space, close with Escape, and navigate with Arrow Keys">
 						<details id="e-n-accordion-item-2500" class="e-n-accordion-item">
 				<summary class="e-n-accordion-item-title" data-accordion-index="1" tabindex="0" aria-expanded="false" aria-controls="e-n-accordion-item-2500">
-					<span class="e-n-accordion-item-title-header"><div class="e-n-accordion-item-title-text"> Item #1 </div></span>
+					<span class="e-n-accordion-item-title-header"><div class="e-n-accordion-item-title-text">Is this a real company?</div></span>
 							<span class="e-n-accordion-item-title-icon">
 			<span class="e-opened"><svg aria-hidden="true" class="e-font-icon-svg e-fas-long-arrow-alt-up" viewbox="0 0 256 512" xmlns="http://www.w3.org/2000/svg"><path d="M88 166.059V468c0 6.627 5.373 12 12 12h56c6.627 0 12-5.373 12-12V166.059h46.059c21.382 0 32.09-25.851 16.971-40.971l-86.059-86.059c-9.373-9.373-24.569-9.373-33.941 0l-86.059 86.059c-15.119 15.119-4.411 40.971 16.971 40.971H88z"></path></svg></span>
 			<span class="e-closed"><svg aria-hidden="true" class="e-font-icon-svg e-fas-long-arrow-alt-down" viewbox="0 0 256 512" xmlns="http://www.w3.org/2000/svg"><path d="M168 345.941V44c0-6.627-5.373-12-12-12h-56c-6.627 0-12 5.373-12 12v301.941H41.941c-21.382 0-32.09 25.851-16.971 40.971l86.059 86.059c9.373 9.373 24.569 9.373 33.941 0l86.059-86.059c15.119-15.119 4.411-40.971-16.971-40.971H168z"></path></svg></span>
@@ -446,14 +402,13 @@ In All Fields</h2>				</div>
 						</summary>
 				<div role="region" aria-labelledby="e-n-accordion-item-2500" class="elementor-element elementor-element-bd9d5e0 e-con-full e-flex e-con e-child" data-id="bd9d5e0" data-element_type="container">
 				<div class="elementor-element elementor-element-d5abed5 elementor-widget elementor-widget-text-editor" data-id="d5abed5" data-element_type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>								</div>
+				<div class="elementor-widget-container"><p>No. Website Services is a practice project built to show WordPress and Elementor work.</p></div>
 				</div>
 				</div>
 					</details>
 						<details id="e-n-accordion-item-2501" class="e-n-accordion-item">
 				<summary class="e-n-accordion-item-title" data-accordion-index="2" tabindex="-1" aria-expanded="false" aria-controls="e-n-accordion-item-2501">
-					<span class="e-n-accordion-item-title-header"><div class="e-n-accordion-item-title-text"> Item #2 </div></span>
+					<span class="e-n-accordion-item-title-header"><div class="e-n-accordion-item-title-text">What was the site built with?</div></span>
 							<span class="e-n-accordion-item-title-icon">
 			<span class="e-opened"><svg aria-hidden="true" class="e-font-icon-svg e-fas-long-arrow-alt-up" viewbox="0 0 256 512" xmlns="http://www.w3.org/2000/svg"><path d="M88 166.059V468c0 6.627 5.373 12 12 12h56c6.627 0 12-5.373 12-12V166.059h46.059c21.382 0 32.09-25.851 16.971-40.971l-86.059-86.059c-9.373-9.373-24.569-9.373-33.941 0l-86.059 86.059c-15.119 15.119-4.411 40.971 16.971 40.971H88z"></path></svg></span>
 			<span class="e-closed"><svg aria-hidden="true" class="e-font-icon-svg e-fas-long-arrow-alt-down" viewbox="0 0 256 512" xmlns="http://www.w3.org/2000/svg"><path d="M168 345.941V44c0-6.627-5.373-12-12-12h-56c-6.627 0-12 5.373-12 12v301.941H41.941c-21.382 0-32.09 25.851-16.971 40.971l86.059 86.059c9.373 9.373 24.569 9.373 33.941 0l86.059-86.059c15.119-15.119 4.411-40.971-16.971-40.971H168z"></path></svg></span>
@@ -462,14 +417,13 @@ In All Fields</h2>				</div>
 						</summary>
 				<div role="region" aria-labelledby="e-n-accordion-item-2501" class="elementor-element elementor-element-e3741f5 e-con-full e-flex e-con e-child" data-id="e3741f5" data-element_type="container">
 				<div class="elementor-element elementor-element-ccc9efc elementor-widget elementor-widget-text-editor" data-id="ccc9efc" data-element_type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>								</div>
+				<div class="elementor-widget-container"><p>WordPress, with the Elementor page builder and the OceanWP theme.</p></div>
 				</div>
 				</div>
 					</details>
 						<details id="e-n-accordion-item-2502" class="e-n-accordion-item">
 				<summary class="e-n-accordion-item-title" data-accordion-index="3" tabindex="-1" aria-expanded="false" aria-controls="e-n-accordion-item-2502">
-					<span class="e-n-accordion-item-title-header"><div class="e-n-accordion-item-title-text"> Item #3 </div></span>
+					<span class="e-n-accordion-item-title-header"><div class="e-n-accordion-item-title-text">Why is this a static copy?</div></span>
 							<span class="e-n-accordion-item-title-icon">
 			<span class="e-opened"><svg aria-hidden="true" class="e-font-icon-svg e-fas-long-arrow-alt-up" viewbox="0 0 256 512" xmlns="http://www.w3.org/2000/svg"><path d="M88 166.059V468c0 6.627 5.373 12 12 12h56c6.627 0 12-5.373 12-12V166.059h46.059c21.382 0 32.09-25.851 16.971-40.971l-86.059-86.059c-9.373-9.373-24.569-9.373-33.941 0l-86.059 86.059c-15.119 15.119-4.411 40.971 16.971 40.971H88z"></path></svg></span>
 			<span class="e-closed"><svg aria-hidden="true" class="e-font-icon-svg e-fas-long-arrow-alt-down" viewbox="0 0 256 512" xmlns="http://www.w3.org/2000/svg"><path d="M168 345.941V44c0-6.627-5.373-12-12-12h-56c-6.627 0-12 5.373-12 12v301.941H41.941c-21.382 0-32.09 25.851-16.971 40.971l86.059 86.059c9.373 9.373 24.569 9.373 33.941 0l86.059-86.059c15.119-15.119 4.411-40.971-16.971-40.971H168z"></path></svg></span>
@@ -478,14 +432,13 @@ In All Fields</h2>				</div>
 						</summary>
 				<div role="region" aria-labelledby="e-n-accordion-item-2502" class="elementor-element elementor-element-8618066 e-con-full e-flex e-con e-child" data-id="8618066" data-element_type="container">
 				<div class="elementor-element elementor-element-f58e9c2 elementor-widget elementor-widget-text-editor" data-id="f58e9c2" data-element_type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>								</div>
+				<div class="elementor-widget-container"><p>It runs on GitHub Pages, which serves files only, so the WordPress pages were exported.</p></div>
 				</div>
 				</div>
 					</details>
 						<details id="e-n-accordion-item-2503" class="e-n-accordion-item">
 				<summary class="e-n-accordion-item-title" data-accordion-index="4" tabindex="-1" aria-expanded="false" aria-controls="e-n-accordion-item-2503">
-					<span class="e-n-accordion-item-title-header"><div class="e-n-accordion-item-title-text"> Item #4 </div></span>
+					<span class="e-n-accordion-item-title-header"><div class="e-n-accordion-item-title-text">How does the contact form send?</div></span>
 							<span class="e-n-accordion-item-title-icon">
 			<span class="e-opened"><svg aria-hidden="true" class="e-font-icon-svg e-fas-long-arrow-alt-up" viewbox="0 0 256 512" xmlns="http://www.w3.org/2000/svg"><path d="M88 166.059V468c0 6.627 5.373 12 12 12h56c6.627 0 12-5.373 12-12V166.059h46.059c21.382 0 32.09-25.851 16.971-40.971l-86.059-86.059c-9.373-9.373-24.569-9.373-33.941 0l-86.059 86.059c-15.119 15.119-4.411 40.971 16.971 40.971H88z"></path></svg></span>
 			<span class="e-closed"><svg aria-hidden="true" class="e-font-icon-svg e-fas-long-arrow-alt-down" viewbox="0 0 256 512" xmlns="http://www.w3.org/2000/svg"><path d="M168 345.941V44c0-6.627-5.373-12-12-12h-56c-6.627 0-12 5.373-12 12v301.941H41.941c-21.382 0-32.09 25.851-16.971 40.971l86.059 86.059c9.373 9.373 24.569 9.373 33.941 0l86.059-86.059c15.119-15.119 4.411-40.971-16.971-40.971H168z"></path></svg></span>
@@ -495,8 +448,7 @@ In All Fields</h2>				</div>
 				<div role="region" aria-labelledby="e-n-accordion-item-2503" class="elementor-element elementor-element-4f4a940 e-flex e-con-boxed e-con e-child" data-id="4f4a940" data-element_type="container">
 					<div class="e-con-inner">
 				<div class="elementor-element elementor-element-19221ab elementor-widget elementor-widget-text-editor" data-id="19221ab" data-element_type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>								</div>
+				<div class="elementor-widget-container"><p>Through Web3Forms, because a static copy has no WordPress server.</p></div>
 				</div>
 					</div>
 				</div>
@@ -509,7 +461,7 @@ In All Fields</h2>				</div>
 							<div class="e-n-accordion" aria-label="Accordion. Open links with Enter or Space, close with Escape, and navigate with Arrow Keys">
 						<details id="e-n-accordion-item-1310" class="e-n-accordion-item">
 				<summary class="e-n-accordion-item-title" data-accordion-index="1" tabindex="0" aria-expanded="false" aria-controls="e-n-accordion-item-1310">
-					<span class="e-n-accordion-item-title-header"><div class="e-n-accordion-item-title-text"> Item #5 </div></span>
+					<span class="e-n-accordion-item-title-header"><div class="e-n-accordion-item-title-text">Which pages are there?</div></span>
 							<span class="e-n-accordion-item-title-icon">
 			<span class="e-opened"><svg aria-hidden="true" class="e-font-icon-svg e-fas-long-arrow-alt-up" viewbox="0 0 256 512" xmlns="http://www.w3.org/2000/svg"><path d="M88 166.059V468c0 6.627 5.373 12 12 12h56c6.627 0 12-5.373 12-12V166.059h46.059c21.382 0 32.09-25.851 16.971-40.971l-86.059-86.059c-9.373-9.373-24.569-9.373-33.941 0l-86.059 86.059c-15.119 15.119-4.411 40.971 16.971 40.971H88z"></path></svg></span>
 			<span class="e-closed"><svg aria-hidden="true" class="e-font-icon-svg e-fas-long-arrow-alt-down" viewbox="0 0 256 512" xmlns="http://www.w3.org/2000/svg"><path d="M168 345.941V44c0-6.627-5.373-12-12-12h-56c-6.627 0-12 5.373-12 12v301.941H41.941c-21.382 0-32.09 25.851-16.971 40.971l86.059 86.059c9.373 9.373 24.569 9.373 33.941 0l86.059-86.059c15.119-15.119 4.411-40.971-16.971-40.971H168z"></path></svg></span>
@@ -518,14 +470,13 @@ In All Fields</h2>				</div>
 						</summary>
 				<div role="region" aria-labelledby="e-n-accordion-item-1310" class="elementor-element elementor-element-483d013 e-con-full e-flex e-con e-child" data-id="483d013" data-element_type="container">
 				<div class="elementor-element elementor-element-10f58c4 elementor-widget elementor-widget-text-editor" data-id="10f58c4" data-element_type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>								</div>
+				<div class="elementor-widget-container"><p>Home, About, Services and Contact.</p></div>
 				</div>
 				</div>
 					</details>
 						<details id="e-n-accordion-item-1311" class="e-n-accordion-item">
 				<summary class="e-n-accordion-item-title" data-accordion-index="2" tabindex="-1" aria-expanded="false" aria-controls="e-n-accordion-item-1311">
-					<span class="e-n-accordion-item-title-header"><div class="e-n-accordion-item-title-text"> Item #6 </div></span>
+					<span class="e-n-accordion-item-title-header"><div class="e-n-accordion-item-title-text">Is it made for phones?</div></span>
 							<span class="e-n-accordion-item-title-icon">
 			<span class="e-opened"><svg aria-hidden="true" class="e-font-icon-svg e-fas-long-arrow-alt-up" viewbox="0 0 256 512" xmlns="http://www.w3.org/2000/svg"><path d="M88 166.059V468c0 6.627 5.373 12 12 12h56c6.627 0 12-5.373 12-12V166.059h46.059c21.382 0 32.09-25.851 16.971-40.971l-86.059-86.059c-9.373-9.373-24.569-9.373-33.941 0l-86.059 86.059c-15.119 15.119-4.411 40.971 16.971 40.971H88z"></path></svg></span>
 			<span class="e-closed"><svg aria-hidden="true" class="e-font-icon-svg e-fas-long-arrow-alt-down" viewbox="0 0 256 512" xmlns="http://www.w3.org/2000/svg"><path d="M168 345.941V44c0-6.627-5.373-12-12-12h-56c-6.627 0-12 5.373-12 12v301.941H41.941c-21.382 0-32.09 25.851-16.971 40.971l86.059 86.059c9.373 9.373 24.569 9.373 33.941 0l86.059-86.059c15.119-15.119 4.411-40.971-16.971-40.971H168z"></path></svg></span>
@@ -534,14 +485,13 @@ In All Fields</h2>				</div>
 						</summary>
 				<div role="region" aria-labelledby="e-n-accordion-item-1311" class="elementor-element elementor-element-37bf0ad e-con-full e-flex e-con e-child" data-id="37bf0ad" data-element_type="container">
 				<div class="elementor-element elementor-element-019ec04 elementor-widget elementor-widget-text-editor" data-id="019ec04" data-element_type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>								</div>
+				<div class="elementor-widget-container"><p>The pages are checked for sideways scrolling at widths from 320 pixels up.</p></div>
 				</div>
 				</div>
 					</details>
 						<details id="e-n-accordion-item-1312" class="e-n-accordion-item">
 				<summary class="e-n-accordion-item-title" data-accordion-index="3" tabindex="-1" aria-expanded="false" aria-controls="e-n-accordion-item-1312">
-					<span class="e-n-accordion-item-title-header"><div class="e-n-accordion-item-title-text"> Item #7 </div></span>
+					<span class="e-n-accordion-item-title-header"><div class="e-n-accordion-item-title-text">Can I buy these services?</div></span>
 							<span class="e-n-accordion-item-title-icon">
 			<span class="e-opened"><svg aria-hidden="true" class="e-font-icon-svg e-fas-long-arrow-alt-up" viewbox="0 0 256 512" xmlns="http://www.w3.org/2000/svg"><path d="M88 166.059V468c0 6.627 5.373 12 12 12h56c6.627 0 12-5.373 12-12V166.059h46.059c21.382 0 32.09-25.851 16.971-40.971l-86.059-86.059c-9.373-9.373-24.569-9.373-33.941 0l-86.059 86.059c-15.119 15.119-4.411 40.971 16.971 40.971H88z"></path></svg></span>
 			<span class="e-closed"><svg aria-hidden="true" class="e-font-icon-svg e-fas-long-arrow-alt-down" viewbox="0 0 256 512" xmlns="http://www.w3.org/2000/svg"><path d="M168 345.941V44c0-6.627-5.373-12-12-12h-56c-6.627 0-12 5.373-12 12v301.941H41.941c-21.382 0-32.09 25.851-16.971 40.971l86.059 86.059c9.373 9.373 24.569 9.373 33.941 0l86.059-86.059c15.119-15.119 4.411-40.971-16.971-40.971H168z"></path></svg></span>
@@ -550,14 +500,13 @@ In All Fields</h2>				</div>
 						</summary>
 				<div role="region" aria-labelledby="e-n-accordion-item-1312" class="elementor-element elementor-element-d75f97c e-con-full e-flex e-con e-child" data-id="d75f97c" data-element_type="container">
 				<div class="elementor-element elementor-element-1cc46b9 elementor-widget elementor-widget-text-editor" data-id="1cc46b9" data-element_type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>								</div>
+				<div class="elementor-widget-container"><p>No. The list is sample content for a made-up company.</p></div>
 				</div>
 				</div>
 					</details>
 						<details id="e-n-accordion-item-1313" class="e-n-accordion-item">
 				<summary class="e-n-accordion-item-title" data-accordion-index="4" tabindex="-1" aria-expanded="false" aria-controls="e-n-accordion-item-1313">
-					<span class="e-n-accordion-item-title-header"><div class="e-n-accordion-item-title-text"> Item #8 </div></span>
+					<span class="e-n-accordion-item-title-header"><div class="e-n-accordion-item-title-text">Who built it?</div></span>
 							<span class="e-n-accordion-item-title-icon">
 			<span class="e-opened"><svg aria-hidden="true" class="e-font-icon-svg e-fas-long-arrow-alt-up" viewbox="0 0 256 512" xmlns="http://www.w3.org/2000/svg"><path d="M88 166.059V468c0 6.627 5.373 12 12 12h56c6.627 0 12-5.373 12-12V166.059h46.059c21.382 0 32.09-25.851 16.971-40.971l-86.059-86.059c-9.373-9.373-24.569-9.373-33.941 0l-86.059 86.059c-15.119 15.119-4.411 40.971 16.971 40.971H88z"></path></svg></span>
 			<span class="e-closed"><svg aria-hidden="true" class="e-font-icon-svg e-fas-long-arrow-alt-down" viewbox="0 0 256 512" xmlns="http://www.w3.org/2000/svg"><path d="M168 345.941V44c0-6.627-5.373-12-12-12h-56c-6.627 0-12 5.373-12 12v301.941H41.941c-21.382 0-32.09 25.851-16.971 40.971l86.059 86.059c9.373 9.373 24.569 9.373 33.941 0l86.059-86.059c15.119-15.119 4.411-40.971-16.971-40.971H168z"></path></svg></span>
@@ -567,8 +516,7 @@ In All Fields</h2>				</div>
 				<div role="region" aria-labelledby="e-n-accordion-item-1313" class="elementor-element elementor-element-ba31a2e e-flex e-con-boxed e-con e-child" data-id="ba31a2e" data-element_type="container">
 					<div class="e-con-inner">
 				<div class="elementor-element elementor-element-e21f4a8 elementor-widget elementor-widget-text-editor" data-id="e21f4a8" data-element_type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>								</div>
+				<div class="elementor-widget-container"><p>Evan Exanes. The email address at the top of the page reaches the builder.</p></div>
 				</div>
 					</div>
 				</div>

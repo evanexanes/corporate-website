@@ -2,7 +2,7 @@
 
 # Corporate website
 
-**A four-page company site with placeholder content, built in WordPress with Elementor.**
+**A four-page practice site for a made-up company, built in WordPress with Elementor.**
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-open-2d4a7c?style=for-the-badge)](https://evanexanes.github.io/corporate-website/)
 [![Case study](https://img.shields.io/badge/Case%20study-read-555555?style=for-the-badge)](https://evanexanes.github.io/02-case-study-corporate.html)
@@ -18,7 +18,7 @@
 
 ## What this shows
 - A WordPress build in Elementor on the OceanWP theme, from page layout to a static export that runs on GitHub Pages.
-- Practice work with placeholder text, so it shows layout and build skills, not a real business.
+- Practice work for a made-up company with sample text, so it shows layout and build skills, not a real business.
 - Every page is documented, with a page list and re-export steps in `docs/DOCUMENTATION.md`.
 
 Lighthouse results for the live demo with mobile settings:
@@ -39,7 +39,7 @@ Lighthouse 13.6.0, mobile settings with simulated throttling, median of three ru
 - [Author](#author)
 
 ## About
-A four-page company site: Home, About, Services and Contact. The text is placeholder. It is a self-initiated WordPress practice build.
+A four-page company site: Home, About, Services and Contact. The company is made up and every page says so. It is a self-initiated WordPress practice build.
 
 ## Stack
 
@@ -59,7 +59,7 @@ Each exported page opens with a documentation header (program name, description,
 GitHub Pages cannot run PHP, so anything that needs the WordPress server does not work in this copy. The contact form sends through Web3Forms instead of Contact Form 7.
 
 ## License
-WordPress, the theme and the plugins are each released under the GNU General Public License, version 2 or later or version 3, as each one states. This repository as a whole is released under the [GNU General Public License, version 3](LICENSE), which all of them allow. The sample text and pictures are placeholder content for a practice build.
+WordPress, the theme and the plugins are each released under the GNU General Public License, version 2 or later or version 3, as each one states. This repository as a whole is released under the [GNU General Public License, version 3](LICENSE), which all of them allow. The sample text and pictures are demonstration content for a practice build.
 
 ## Author
 **Evan Prens P. Exanes** · [GitHub](https://github.com/evanexanes) · [Portfolio](https://evanexanes.github.io/) · [Contact](https://evanexanes.github.io/07-contact.html)

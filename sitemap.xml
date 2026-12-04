@@ -8,13 +8,11 @@ Date Compiled: 2026-12-04
 History
 Date          Description                       Programmer name
 2026-12-04    Initial Implementation            EPPE
+2026-12-04    Practice site content clean-up    EPPE
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://evanexanes.github.io/corporate-website/</loc></url>
   <url><loc>https://evanexanes.github.io/corporate-website/about/</loc></url>
   <url><loc>https://evanexanes.github.io/corporate-website/services/</loc></url>
   <url><loc>https://evanexanes.github.io/corporate-website/contact/</loc></url>
-  <url><loc>https://evanexanes.github.io/corporate-website/hello-world/</loc></url>
-  <url><loc>https://evanexanes.github.io/corporate-website/category/uncategorized/</loc></url>
-  <url><loc>https://evanexanes.github.io/corporate-website/author/corporate/</loc></url>
 </urlset>
