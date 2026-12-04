@@ -23,14 +23,14 @@ These are third-party WordPress files under their own GPL licences and are not e
 ## Pages
 
 Every page below opens with a documentation header: program name, description, author and a
-history table. 7 pages.
+history table. 4 pages.
 
 | File | Page title |
 |---|---|
-| `about/index.html` | About |
-| `contact/index.html` | Contact |
-| `index.html` | Corporate Website |
-| `services/index.html` | Services |
+| `about/index.html` | About us \| Website Services |
+| `contact/index.html` | Contact \| Website Services |
+| `index.html` | Web design and SEO \| Website Services |
+| `services/index.html` | Services \| Website Services |
 
 ## Changing the site
 
@@ -60,3 +60,4 @@ A frozen copy of the site as it was on 4 December 2026, before the speed, mobile
 | 12/04/2026 | Updated Lighthouse numbers | EPPE |
 | 12/04/2026 | Practice site content clean-up | EPPE |
 | 12/04/2026 | Updated Lighthouse numbers | EPPE |
+| 12/04/2026 | Corrected the page list | EPPE |
